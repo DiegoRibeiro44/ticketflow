@@ -53,3 +53,7 @@ composer test
 ```
 
 Os testes usam SQLite em memória e não alteram o banco local.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
